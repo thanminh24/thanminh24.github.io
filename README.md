@@ -1,7 +1,7 @@
 # thanminh24.github.io
 
-Personal portfolio website of Thân Tuệ Minh — AI engineering student focused on machine learning, computer vision, and applied AI.
+Personal portfolio of Thân Tuệ Minh, an AI engineer in Hanoi working on LLM agents, data pipelines and machine learning.
 
-**Live site:** [https://thanminh24.github.io](https://thanminh24.github.io)
+**Live site:** <https://thanminh24.github.io>
 
-Built with plain HTML, CSS, and vanilla JavaScript. Deployed via GitHub Pages.
+Plain HTML, CSS and JavaScript with an English/Vietnamese switch and light/dark themes. A push to `main` deploys through GitHub Pages. Resume downloads come from the `resume-v1` release.

@@ -37,3 +37,6 @@ build/
 # Temporary files
 *.tmp
 *.temp
+
+# Private working notes (must never be committed; the whole repo is deployed)
+old_cursor.txt
