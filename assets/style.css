@@ -277,14 +277,12 @@ section {
 /* Education, experience, projects and publication entries */
 
 .entry,
-.skills,
-#contact .container > p {
+.skills {
   border-radius: var(--radius-card);
   background: var(--card);
 }
 
-.entry,
-#contact .container > p {
+.entry {
   padding: 1.75rem;
 }
 
@@ -485,8 +483,7 @@ section {
     margin-bottom: 1rem;
   }
 
-  .entry,
-  #contact .container > p {
+  .entry {
     padding: 1.25rem;
   }
 
@@ -541,8 +538,7 @@ section {
   }
 
   .entry,
-  .skills,
-  #contact .container > p {
+  .skills {
     padding-inline: 0;
   }
 
