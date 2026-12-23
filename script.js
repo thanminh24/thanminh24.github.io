@@ -3,7 +3,7 @@
  * active-section tracking, and progressive reveal animation.
  */
 
-const MOBILE_NAV_BREAKPOINT = 960;
+const MOBILE_NAV_BREAKPOINT = 1099;
 const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
 
 // ==========================================================================
