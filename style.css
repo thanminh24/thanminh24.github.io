@@ -39,8 +39,7 @@ html {
 }
 
 body {
-  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Be Vietnam Pro', 'Segoe UI', sans-serif;
-  -webkit-font-smoothing: antialiased;
+  font-family: 'Be Vietnam Pro', 'Segoe UI', sans-serif;
   background: var(--bg);
   color: var(--text-secondary);
   line-height: 1.6;
